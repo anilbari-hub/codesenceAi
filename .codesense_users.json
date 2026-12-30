@@ -1,0 +1,12 @@
+{
+  "anilrtf@gmail.in": {
+    "username": "raja",
+    "email": "anilrtf@gmail.in",
+    "password_hash": "abc05aba81d229e7dc9be907b97a6a59:489ce4ec55cf710b76f5b437341e2d30fe466619b22c1f2d724b1ad0996df361bbec1df7f3d63ac5ed27b7b31a0f57b44504374163424785c4aff410a8bcbc87"
+  },
+  "raja@gmail.com": {
+    "username": "raja",
+    "email": "raja@gmail.com",
+    "password_hash": "28cfc9794f45ca355be4be8ef20fbd3e:ae771c62b8caed1f49778c01906c42246dc52fc440fd3a4528bd45486cac1a615a19a9134a8b0a8d4335e5b1194a4765960cbcb7bcbd07a23f51e1346850fff1"
+  }
+}
